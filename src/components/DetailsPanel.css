@@ -1,0 +1,221 @@
+/* Details Panel Styles - Pixel Perfect Implementation */
+
+.details-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.details-panel-header {
+  padding: 24px;
+  border-bottom: 1px solid #e0e0e0;
+  background: #fafafa;
+  flex-shrink: 0;
+}
+
+.details-panel-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 12px 0;
+  line-height: 1.2;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.details-panel-tag {
+  display: inline-block;
+  padding: 4px 8px;
+  background: #e3f2fd;
+  color: #1976d2;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.details-panel-standardized-name {
+  font-size: 16px;
+  color: #333;
+  margin: 0 0 8px 0;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.details-panel-machine-name {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+  line-height: 1.5;
+  font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+}
+
+.details-panel-content {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 24px;
+}
+
+.details-panel-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #888;
+  font-size: 14px;
+}
+
+/* Details Sections */
+.details-section {
+  margin-bottom: 32px;
+}
+
+.details-section:last-child {
+  margin-bottom: 0;
+}
+
+.details-section-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 16px 0;
+  line-height: 1.2;
+}
+
+/* Details Attributes */
+.details-attributes {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.details-attribute {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px;
+  background: #f9f9f9;
+  border-radius: 4px;
+  border-left: 3px solid #4caf50;
+  position: relative;
+  padding-left: 32px;
+}
+
+.details-attribute::before {
+  content: '';
+  position: absolute;
+  left: 12px;
+  top: 16px;
+  width: 8px;
+  height: 8px;
+  background-color: #4caf50;
+  border-radius: 50%;
+}
+
+.details-attribute-label {
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.details-attribute-value {
+  font-size: 14px;
+  color: #1a1a1a;
+  font-weight: 400;
+}
+
+/* Scrollbar Styling */
+.details-panel-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.details-panel-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.details-panel-content::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.details-panel-content::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Responsive Breakpoints */
+@media (min-width: 1920px) {
+  .details-panel-title {
+    font-size: clamp(20px, 1.042vw, 24px);
+  }
+  
+  .details-panel-standardized-name {
+    font-size: clamp(16px, 0.833vw, 18px);
+  }
+  
+  .details-panel-machine-name {
+    font-size: clamp(14px, 0.73vw, 16px);
+  }
+  
+  .details-section-title {
+    font-size: clamp(18px, 0.938vw, 20px);
+  }
+  
+  .details-attribute-value {
+    font-size: clamp(14px, 0.73vw, 16px);
+  }
+}
+
+@media (min-width: 2560px) {
+  .details-panel-title {
+    font-size: clamp(24px, 0.938vw, 28px);
+  }
+  
+  .details-panel-standardized-name {
+    font-size: clamp(18px, 0.703vw, 20px);
+  }
+  
+  .details-panel-machine-name {
+    font-size: clamp(16px, 0.625vw, 18px);
+  }
+  
+  .details-section-title {
+    font-size: clamp(20px, 0.781vw, 22px);
+  }
+  
+  .details-attribute-value {
+    font-size: clamp(16px, 0.625vw, 18px);
+  }
+}
+
+@media (min-width: 3840px) {
+  .details-panel-title {
+    font-size: clamp(28px, 0.729vw, 32px);
+  }
+  
+  .details-panel-standardized-name {
+    font-size: clamp(20px, 0.521vw, 22px);
+  }
+  
+  .details-panel-machine-name {
+    font-size: clamp(18px, 0.469vw, 20px);
+  }
+  
+  .details-section-title {
+    font-size: clamp(22px, 0.573vw, 24px);
+  }
+  
+  .details-attribute-value {
+    font-size: clamp(18px, 0.469vw, 20px);
+  }
+}
+
